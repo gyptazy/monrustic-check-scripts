@@ -1,0 +1,11 @@
+[workspace]
+members = [
+    "forgejo",
+    "synapse",
+    "proxmox-ve",
+    "proxmox-backup",
+    "xenorchestra",
+    "truenas",
+    "zsvirt",
+]
+resolver = "2"

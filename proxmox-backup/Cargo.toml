@@ -1,0 +1,16 @@
+[package]
+name = "check_proxmox_backup"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "check_proxmox_backup"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+clap = { version = "4", features = ["derive"] }
+serde_json = "1"
+serde = { version = "1", features = ["derive"] }
+chrono = { version = "0.4", features = ["clock", "std"] }
