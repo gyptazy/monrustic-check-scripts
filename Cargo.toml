@@ -9,3 +9,7 @@ members = [
     "zsvirt",
 ]
 resolver = "2"
+
+[workspace.package]
+authors = ["Florian Paul Azim Hoberg @gyptazy <gyptazy@gyptazy.com>"]
+repository = "https://github.com/gyptazy/monrustic-check-scripts"
